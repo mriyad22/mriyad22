@@ -1,92 +1,71 @@
 <div align="center">
 
-<img src="assets/github-banner.png" alt="Riyad Bepari developer banner" width="100%">
+<img src="assets/github-banner.png" alt="Riyad Bepari - Developer banner" width="100%">
 
+# Riyad Bepari
 
-
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+repository" alt="Welcome to my GitHub repository..." />
-</h2>
-
-
-### Python & Django Developer | Programmer | Cybersecurity Specialist
+**Python & Django Developer · Application Security Enthusiast**
 
 Building secure web applications and solving real-world problems with code.
 
-[![GitHub](https://img.shields.io/badge/GitHub-mriyad22-181717?style=for-the-badge&logo=github)](https://github.com/mriyad22)
-![Software Engineering](https://img.shields.io/badge/Focus-Software%20Engineering-0EA5E9?style=for-the-badge)
-![Cybersecurity](https://img.shields.io/badge/Specialization-Cybersecurity-8B5CF6?style=for-the-badge)
 </div>
 
 ---
 
 ## About Me
 
-I am a Computer Science & Technology (CST) student at Dhaka Govt. Polytechnic Institute, deep diving into backend engineering, software engineering, and cybersecurity.
+I am a Computer Science & Technology (CST) student at Dhaka Govt. Polytechnic Institute, focused on **backend development** with a strong interest in **cybersecurity**. My goal is to build software that is reliable, maintainable, and secure.
 
-- Building robust, scalable, and maintainable web applications
-- Applying object-oriented programming principles and software design concepts
-- Creating responsive and user-friendly interfaces with HTML, CSS, Bootstrap, and JavaScript
-- Conducting security assessments and evaluating common web application vulnerabilities
-- Focused on secure coding practices, vulnerability analysis, and professional security reporting
-- Continuously enhancing code quality, problem-solving, and application architecture skills
-
-> My goal is to build reliable, maintainable, and secure software that solves real problems.
+- **Backend:** Developing web applications with Python and Django, applying object-oriented design principles
+- **Frontend:** Creating responsive, user-friendly interfaces with HTML, CSS, Bootstrap, and JavaScript
+- **Security:** Applying secure coding practices, assessing common web vulnerabilities, and writing clear security reports
 
 ---
 
 ## Tech Stack
 
-**Languages**
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Backend** | ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white) |
+| **Frontend & CMS** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **Security** | ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square) ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white) ![Nessus](https://img.shields.io/badge/Nessus-00A88F?style=flat-square&logo=tenable&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Frameworks & Web Development**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/Django_REST_Framework-CC0000?style=for-the-badge&logo=django&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-
-**Databases & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
-**Cybersecurity**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00A88F?style=for-the-badge&logo=tenable&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ---
 
+<!-- FEATURED PROJECTS: fill in your real projects, then delete this line and the closing line below.
 
-## GitHub Analytics
+## Featured Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| [Project Name](https://github.com/mriyad22/REPOSITORY) | What problem it solves and its key features | Django, PostgreSQL |
+| [Project Name](https://github.com/mriyad22/REPOSITORY) | What problem it solves and its key features | Django REST Framework |
+| [Project Name](https://github.com/mriyad22/REPOSITORY) | What you tested, found, and fixed | Burp Suite, OWASP |
+
+---
+
+-->
+
+## Current Focus
+
+- Building production-ready Django applications and REST APIs
+- Strengthening database design and query optimization
+- Practising structured web application security testing in authorized environments
+- Improving testing, debugging, and technical documentation
+
+---
+
+<!-- GITHUB ACTIVITY: to show these cards, delete this line and the closing line below.
+
+## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/mriyad22">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mriyad22&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-</a>
-
-<a href="https://github.com/mriyad22">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriyad22&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</a>
-
-<br>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=mriyad22&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mriyad22&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 
 <img width="70%" src="https://streak-stats.demolab.com?user=mriyad22&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
 
@@ -94,30 +73,21 @@ I am a Computer Science & Technology (CST) student at Dhaka Govt. Polytechnic In
 
 ---
 
-## Current Goals
-
-- **Backend Engineering:** Design and develop scalable, maintainable, and production-ready Django applications.
-- **Database Architecture:** Strengthen database modeling, query optimization, and relational database design.
-- **Application Security:** Integrate secure coding practices and conduct structured web application vulnerability assessments.
-- **Software Engineering:** Enhancing object-oriented programming design, and problem-solving capabilities.
-- **Quality & Reliability:** Improve application testing, debugging, and code quality.
-- **Technical Documentation:** Maintain comprehensive project documentation covering architecture, implementation decisions, and security considerations.
-- **Continuous Improvement:** Build practical projects that demonstrate software engineering skills and security awareness.
-
----
+-->
 
 ## Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mriyad22)
 
-<!-- Add your verified LinkedIn URL and professional email here when ready. -->
+<!-- Add your real links, then move these two lines outside the comment.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR-USERNAME)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+-->
 
 ---
 
 <div align="center">
 
-### Code. Secure. Build. Grow.
-
-*Keep learning. Keep building. Keep securing.*
+**Code. Secure. Build. Grow.**
 
 </div>
